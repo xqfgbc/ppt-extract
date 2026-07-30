@@ -2,6 +2,25 @@
 
 双通道 PPT/PDF 内容提取方法论。自动识别输入类型，融合图片通道（OCR）和结构化通道（python-pptx / pdfplumber）重建 PPT 逻辑关系，输出结构化 Markdown 文档。
 
+## 安装 (Claude Code CLI)
+
+```bash
+# 1. 克隆仓库
+git clone https://github.com/xqfgbc/ppt-extract.git ~/ppt-extract
+
+# 2. 链接到 Claude Code skills 目录
+ln -s ~/ppt-extract ~/.claude/skills/ppt-extract
+
+# 3. 一键安装环境依赖
+cd ~/ppt-extract && bash setup.sh
+```
+
+安装后在 Claude Code 中通过 `/ppt-extract` 或自然语言调用：
+
+```
+解析 "xxx.pptx"，提取内容并输出结构化文档
+```
+
 ## 特性
 
 - **自动识别输入**：根据扩展名自动选择 PPTX 或 PDF 提取策略
