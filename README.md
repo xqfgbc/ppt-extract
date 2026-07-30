@@ -12,7 +12,17 @@
 
 ## 快速开始
 
-### 环境依赖
+### 一键安装
+
+```bash
+bash setup.sh
+```
+
+自动完成：检测环境 → 安装缺失依赖 → 生成 `config.sh`。支持 macOS (brew)、Linux (apt/dnf)。
+
+### 手动安装
+
+**环境依赖：**
 
 | 工具 | 用途 | 安装方式 |
 |------|------|----------|
@@ -102,11 +112,12 @@ output/
 
 ```
 ppt-extract/
+├── setup.sh              ← 一键环境安装脚本
 ├── SKILL.md              ← Claude Code skill 定义文件
 ├── extract_pptx.py       ← PPTX 结构化提取脚本
 ├── extract_pdf.py        ← PDF 结构化提取脚本
 ├── config.example.sh     ← 配置模板（可提交）
-├── config.sh             ← 本机配置（不提交）
+├── config.sh             ← 本机配置（不提交，setup.sh 自动生成）
 └── .gitignore
 ```
 
